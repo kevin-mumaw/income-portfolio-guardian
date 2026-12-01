@@ -10,7 +10,7 @@
 targets:
   tier_1: 0.15   # VOO -- stability anchor; lowered from 25% on 2026-09-25 (see DECISIONS.md)
   tier_2: 0.65   # SPYI/QQQI/YMAX -- primary income engine
-  tier_3: 0.20   # MRNY (AMDY exited 2026-11-20) -- raised from 10%; deliberate higher-yield sleeve, decay risk monitored
+  tier_3: 0.20   # MRNY + YANT 1-share test position (AMDY exited 2026-11-20) -- raised from 10%; deliberate higher-yield sleeve, decay risk monitored
 
 holdings:
   - symbol: VOO
@@ -30,7 +30,11 @@ holdings:
                             # +308.65% 1yr total return vs only +7.57%/yr since inception shows a
                             # rough multi-year stretch before this recent spike
     account: roth
-    sub_weight: 1.00  # sole Tier 3 holding since AMDY exit 2026-11-20 (was 0.50 in a 50/50 split with AMDY)
+    sub_weight: 1.00  # Tier 3 new-capital split remains MRNY-only; YANT test share has no sub_weight
+
+  - symbol: YANT
+    tier: 3                # single-stock Anthropic (ANT) synthetic covered call -- 1-share Roth test position bought 2026-11-30 @ $56.95; launched 2026-11-24, first distribution expected to be announced 2026-12-09; needs 3+ ROC periods after distributions begin before evaluation
+    account: roth          # NOTE: deliberately no sub_weight -- counted in Tier 3 drift by market value, excluded from the automatic new-capital split until Kevin sizes it beyond a test share
 
   - symbol: QQQI
     tier: 2                # Nasdaq-100 partial covered call (NEOS) -- replaced XYLD Sept 2026
@@ -118,8 +122,6 @@ watchlist:
     proposed_tier: 2   # NEOS Russell 2000 covered call (small-cap) -- same family as SPYI/QQQI, diversifies Tier 2 beyond large-cap; monthly, 0.68% fee, ~14.2% distribution rate as of Oct 2026
     roc_pct: [1.0, 0.76, 1.0]   # fractions, oldest first: ex-dates 9/16/2026 (100% ROC), 10/21/2026 (76% ROC), 11/18/2026 (100% ROC)
     roc_source: "NEOS 19a-1 notices for 9/16, 10/21, and 11/18/2026 distributions, checked 2026-11-29"
-  - symbol: YANT
-    proposed_tier: 3   # single-stock Anthropic (ANT) synthetic covered call -- LAUNCHED 2026-11-24 (NYSE Arca); Group 2 weekly payer, first distribution expected to be announced 2026-12-09; 1.01% expense ratio; add roc_pct once distributions begin, needs 3+ periods to evaluate
 
 decay_warning_rule:
   roc_pct_threshold: 0.90
