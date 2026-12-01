@@ -24,6 +24,10 @@ positions:
     account: roth
     shares: 172.557204
 
+  - symbol: YANT
+    account: roth
+    shares: 1
+
   # Traditional IRA -- new as of Sept 2026, Roth contributions blocked by MFS filing status
   - symbol: QQQI
     account: traditional
