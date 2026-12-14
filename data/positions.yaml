@@ -6,7 +6,7 @@ positions:
   # Roth IRA
   - symbol: SPYI
     account: roth
-    shares: 209.809168
+    shares: 210.214436
 
   - symbol: VOO
     account: roth
@@ -14,15 +14,15 @@ positions:
 
   - symbol: YMAX
     account: roth
-    shares: 1259.370828
+    shares: 1260.164478
 
   - symbol: QQQI
     account: roth
-    shares: 166.279309
+    shares: 166.486648
 
   - symbol: MRNY
     account: roth
-    shares: 197.715659
+    shares: 204.870309
 
   - symbol: YANT
     account: roth
