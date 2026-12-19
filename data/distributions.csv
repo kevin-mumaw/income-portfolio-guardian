@@ -38,7 +38,7 @@ AMDY,2026-09-17,0.3906,,,0.0000,https://yieldmaxetfs.com/our-etfs/amdy/,12.98,ma
 YMAX,2026-09-23,0.0596,,,0.0812,https://yieldmaxetfs.com/our-etfs/ymax/,37.23,"received $37.23, matches current full share count (624.703307)"
 AMDY,2026-09-24,0.7791,,,0.9736,https://yieldmaxetfs.com/our-etfs/amdy/,25.87,"received $25.87, matches current full share count (33.207893) -- roughly 2x prior cycle rate"
 MRNY,2026-09-24,0.6367,,,0.9886,https://yieldmaxetfs.com/our-etfs/mrny/,27.27,"received $27.27, matches current full share count (42.825928)"
-VOO,2026-09-28,1.823,,703.61,,,15.50,"received $15.50 on 8.504017 shares (1.823 x 8.504017 = 15.50); DRIP reinvested; ex-date and rate confirmed by yfinance"
+VOO,2026-09-28,1.823,,703.61,,,15.50,received $15.50 on 8.504017 shares (1.823 x 8.504017 = 15.50); DRIP reinvested; ex-date and rate confirmed by yfinance
 YMAX,2026-09-30,0.0596,,,0.2649,https://yieldmaxetfs.com/our-etfs/ymax/,41.89,"received $41.89, matches current full share count (702.798421)"
 MRNY,2026-10-01,0.8073,,,0.9938,https://yieldmaxetfs.com/our-etfs/mrny/,54.81,"received $54.81, matches current full share count (67.895995)"
 AMDY,2026-10-01,0.9871,,,0.9804,https://yieldmaxetfs.com/our-etfs/amdy/,51.98,"received $51.98, matches current full share count (52.659231)"
@@ -74,15 +74,21 @@ AMDY,2026-11-05,0.3361,,32.52,1.0000,https://yieldmaxetfs.com/our-etfs/amdy/,29.
 MRNY,2026-11-05,0.7297,,43.13,1.0000,https://yieldmaxetfs.com/our-etfs/mrny/,80.62,received $80.62 on 110.4819 shares | ROC 100% per sponsor table
 AMDY,2026-11-12,0.3553,,,0.0367,https://yieldmaxetfs.com/our-etfs/amdy/,31.28,received $31.28 on 88.041476 shares
 MRNY,2026-11-12,0.7273,,,0.9731,https://yieldmaxetfs.com/our-etfs/mrny/,80.35,received $80.35 on 110.4819 shares
-YMAX,2026-11-18,0.0386,,,,https://yieldmaxetfs.com/our-etfs/ymax/,46.31,received $46.31 on 1199.7559 shares | ROC pending
-SPYI,2026-11-18,0.516,,,,,103.08,received $103.08 on 199.7599 shares | ROC pending
-QQQI,2026-11-18,0.5838,,,,,88.79,received $88.79 on 152.0862 shares | ROC pending
-MRNY,2026-11-19,0.5259,,,,https://yieldmaxetfs.com/our-etfs/mrny/,58.82,received $58.82 on 111.8508 shares | ROC pending
+YMAX,2026-11-18,0.0386,,,0.1017,https://yieldmaxetfs.com/our-etfs/ymax/,46.31,received $46.31 on 1199.7559 shares | ROC 10.17% per sponsor table
+SPYI,2026-11-18,0.516,,,0.9600,https://neosfunds.com/spyi/,103.08,received $103.08 on 199.7599 shares | 19a-1: 96% ROC anticipated (book-basis estimate)
+QQQI,2026-11-18,0.5838,,,1.0000,https://neosfunds.com/wp-content/uploads/QQQI-19a-1-Notice-11.18.26-Confidential.pdf,88.79,received $88.79 on 152.0862 shares | 19a-1: 100% ROC anticipated (book-basis estimate)
+MRNY,2026-11-19,0.5259,,,0.0000,https://yieldmaxetfs.com/our-etfs/mrny/,58.82,received $58.82 on 111.8508 shares | ROC 0.00% per sponsor table
 AMDY,2026-11-19,0.4258,,,,https://yieldmaxetfs.com/our-etfs/amdy/,38.02,received $38.02 on 89.2978 shares | ROC pending | position closed 2026-11-20
-YMAX,2026-11-25,0.0481,,,0.4437,https://yieldmaxetfs.com/our-etfs/ymax/,60.58,"received $60.58 on 1259.3708 shares | ROC 44.37% per sponsor table"
-MRNY,2026-11-27,0.5551,,,0.0000,https://yieldmaxetfs.com/our-etfs/mrny/,95.79,"received $95.79 on 172.5572 shares | ROC 0% per sponsor table"
-YMAX,2026-12-02,0.0490,,,0.3483,https://yieldmaxetfs.com/our-etfs/ymax/,61.71,"received $61.71 on 1259.370828 shares | ROC 34.83% per sponsor table | payable 2026-12-03"
-MRNY,2026-12-03,1.2407,,,0.9780,https://yieldmaxetfs.com/our-etfs/mrny/,219.25,"received $219.25 on 176.717567 shares | ROC 97.80% per sponsor table"
-YMAX,2026-12-09,0.0497,,,,https://yieldmaxetfs.com/our-etfs/ymax/,62.59,"received $62.59 on 1259.370828 shares | payable 2026-12-10 | ROC pending"
-MRNY,2026-12-10,1.1697,,,,https://yieldmaxetfs.com/our-etfs/mrny/,,"declared 2026-12-09 | payable 2026-12-11 | expected $231.27 on 197.715659 shares | ROC pending"
-YANT,2026-12-10,1.1272,,,,https://yieldmaxetfs.com/our-etfs/yant/,,"first distribution declared 2026-12-09 | payable 2026-12-11 | expected $1.13 on 1 share | ROC pending"
+YMAX,2026-11-25,0.0481,,,0.4437,https://yieldmaxetfs.com/our-etfs/ymax/,60.58,received $60.58 on 1259.3708 shares | ROC 44.37% per sponsor table
+MRNY,2026-11-27,0.5551,,,0.0000,https://yieldmaxetfs.com/our-etfs/mrny/,95.79,received $95.79 on 172.5572 shares | ROC 0% per sponsor table
+YMAX,2026-12-02,0.0490,,,0.3483,https://yieldmaxetfs.com/our-etfs/ymax/,61.71,received $61.71 on 1259.370828 shares | ROC 34.83% per sponsor table | payable 2026-12-03
+MRNY,2026-12-03,1.2407,,,0.9780,https://yieldmaxetfs.com/our-etfs/mrny/,219.25,received $219.25 on 176.717567 shares | ROC 97.80% per sponsor table
+YMAX,2026-12-09,0.0497,,,0.6280,https://yieldmaxetfs.com/our-etfs/ymax/,62.59,received $62.59 on 1259.370828 shares | payable 2026-12-10 | ROC 62.80% per sponsor table
+MRNY,2026-12-10,1.1697,,,0.9775,https://yieldmaxetfs.com/our-etfs/mrny/,231.27,received $231.27 on 197.715659 shares | payable 2026-12-11 | ROC 97.75% per sponsor table
+YANT,2026-12-10,1.1272,,,0.0000,https://yieldmaxetfs.com/our-etfs/yant/,1.13,received $1.13 on 1 share | first distribution | payable 2026-12-11 | ROC 0.00% per sponsor table
+YMAX,2026-12-16,0.0491,,,0.7208,https://yieldmaxetfs.com/our-etfs/ymax/,61.87,received $61.87 on 1260.164478 shares | payable 2026-12-17 | ROC 72.08% per sponsor table
+QQQI,2026-12-16,0.5566,,,0.9100,https://neosfunds.com/wp-content/uploads/QQQI-19a-1-Notice-12.16.26-Confidential.pdf,,declared 2026-12-15 | record 2026-12-16 | payable 2026-12-18 | expected $92.67 on 166.486648 roth shares | not yet posted in Roth cash at 2026-12-18 evening check | 19a-1: 91% ROC anticipated (book-basis estimate)
+SPYI,2026-12-16,0.4866,,,0.9000,https://neosfunds.com/wp-content/uploads/SPYI-19a-1-Notice-12.16.26-Confidential.pdf,,declared 2026-12-15 | record 2026-12-16 | payable 2026-12-18 | expected $102.29 on 210.214436 roth shares | not yet posted in Roth cash at 2026-12-18 evening check | 19a-1: 90% ROC anticipated (book-basis estimate)
+QQQI,2026-12-16,0.5566,,,0.9100,https://neosfunds.com/wp-content/uploads/QQQI-19a-1-Notice-12.16.26-Confidential.pdf,,"declared 2026-12-15 | payable 2026-12-18 | expected $1.21, traditional account, 2.180835 shares | 19a-1: 91% ROC anticipated (book-basis estimate)"
+MRNY,2026-12-17,1.0612,,,0.0000,https://yieldmaxetfs.com/our-etfs/mrny/,,declared 2026-12-16 | payable 2026-12-18 | expected $217.41 on 204.870309 shares | not yet posted in Roth cash at 2026-12-18 evening check | ROC 0.00% per sponsor table
+YANT,2026-12-17,1.2215,,,0.9783,https://yieldmaxetfs.com/our-etfs/yant/,,declared 2026-12-16 | payable 2026-12-18 | expected $1.22 on 1 share | not yet posted in Roth cash at 2026-12-18 evening check | ROC 97.83% per sponsor table
