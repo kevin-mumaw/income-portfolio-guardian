@@ -6,7 +6,7 @@ positions:
   # Roth IRA
   - symbol: SPYI
     account: roth
-    shares: 211.697822
+    shares: 217.434886
 
   - symbol: VOO
     account: roth
@@ -14,19 +14,23 @@ positions:
 
   - symbol: YMAX
     account: roth
-    shares: 1264.177319
+    shares: 1280.228683
 
   - symbol: QQQI
     account: roth
-    shares: 167.182137
+    shares: 169.898434
 
   - symbol: MRNY
     account: roth
-    shares: 212.380031
+    shares: 221.722136
 
   - symbol: YANT
     account: roth
     shares: 1
+
+  - symbol: AMDW
+    account: roth
+    shares: 2
 
   # Traditional IRA -- new as of Sept 2026, Roth contributions blocked by MFS filing status
   - symbol: QQQI
