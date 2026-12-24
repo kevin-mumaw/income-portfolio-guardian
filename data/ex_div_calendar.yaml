@@ -14,7 +14,7 @@ holdings:
   - symbol: VOO
     account: roth
     frequency: quarterly
-    next_ex_date: "2026-12-22"   # ESTIMATE (late Dec; Vanguard announces 1-2 wks ahead) -- confirm at investor.vanguard.com
+    next_ex_date: "2027-03-23"   # ESTIMATE (late Mar; Vanguard announces 1-2 wks ahead) -- confirm at investor.vanguard.com
 
   - symbol: YMAX
     account: roth
@@ -30,6 +30,16 @@ holdings:
     account: roth
     frequency: weekly
     ex_weekday: Thursday    # pay Friday -- Group 2, same as AMDY, confirmed via dripcalc.com
+
+  - symbol: YANT
+    account: roth
+    frequency: weekly
+    ex_weekday: Thursday    # pay Monday -- YieldMax Group 2; ex 2026-12-10, 12-17, 12-24
+
+  - symbol: AMDW
+    account: roth
+    frequency: weekly
+    ex_weekday: Monday      # pay Tuesday -- Roundhill WeeklyPay; ex 2026-12-21, next 12-28
 
   - symbol: QQQI
     account: roth
