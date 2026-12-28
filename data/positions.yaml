@@ -30,7 +30,7 @@ positions:
 
   - symbol: AMDW
     account: roth
-    shares: 2
+    shares: 3
 
   # Traditional IRA -- new as of Sept 2026, Roth contributions blocked by MFS filing status
   - symbol: QQQI
