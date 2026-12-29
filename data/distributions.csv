@@ -95,5 +95,6 @@ YANT,2026-12-17,1.2215,,,0.9783,https://yieldmaxetfs.com/our-etfs/yant/,1.22,"de
 AMDW,2026-12-21,0.579291,,,1.0000,https://www.roundhillinvestments.com/etf/amdw/,0.50,received $0.50 cash on 0.867804 shares | payable 2026-12-22 | ROC 100% per Roundhill 19a-1 notice (estimate)
 VOO,2026-12-21,2.0439,,,,https://investor.vanguard.com/investment-products/etfs/profile/voo,,reinvested | filled 2026-12-24 0.030953 shares at $679.08 = $21.02 | payable 2026-12-23 | VOO now 10.317475 shares
 YMAX,2026-12-23,0.0483,,,0.0000,https://yieldmaxetfs.com/our-etfs/ymax/,61.06,received $61.06 cash on 1264.177319 shares | payable 2026-12-24 | ROC 0.00% per sponsor table | Kevin confirmed landed 2026-12-24 evening
-MRNY,2026-12-24,1.2451,,,,https://yieldmaxetfs.com/our-etfs/mrny/,,declared | expected $276.07 on 221.722136 shares | payable 2026-12-28 | ROC pending
-YANT,2026-12-24,1.4084,,,,https://yieldmaxetfs.com/our-etfs/yant/,,declared | expected $1.41 on 1 share | payable 2026-12-28 | ROC pending
+MRNY,2026-12-24,1.2451,,,0.9679,https://yieldmaxetfs.com/our-etfs/mrny/,,declared 2026-12-23 | expected $276.07 on 221.722136 shares | payable 2026-12-28 | not yet in Roth cash at 2026-12-28 evening check (cash $3.49) | ROC 96.79% per sponsor table
+YANT,2026-12-24,1.4084,,,,https://yieldmaxetfs.com/our-etfs/yant/,,declared 2026-12-23 | expected $1.41 on 1 share | payable 2026-12-28 | not yet in Roth cash at 2026-12-28 evening check (cash $3.49) | ROC pending - sponsor table has no 2026-12-24 row yet
+AMDW,2026-12-28,1.1756,,,,https://www.roundhillinvestments.com/etf/amdw/,,declared 2026-12-24 | expected $2.35 on 2 eligible shares (3rd share bought on ex-date 2026-12-28 does not receive it) | payable 2026-12-29 | ROC pending
